@@ -1,2 +1,8 @@
+github.com/bbmumford/loom v0.1.0 h1:bdaV5X2D5CyWOZeBbSbJpEuK14q+aMXkAN7S7386Pbc=
+github.com/bbmumford/loom v0.1.0/go.mod h1:c/iGfY9PcU8ulS46SOf9da5bd4MyVCs9h+f7XHi1lxM=
+github.com/bbmumford/warrant v0.2.0 h1:RMOphi1aXnNLYatcjNlEONjOmeoUgL81Z2SqELqDDeA=
+github.com/bbmumford/warrant v0.2.0/go.mod h1:xPP+//V08kOifgGonPBcHKd6A05sQ4Xm+D6wfscWMuU=
+github.com/bbmumford/weft v0.3.0 h1:/JsWwSJwActkWOyZ+sbqIyslnVb7A2ejmY7sYu4mPdw=
+github.com/bbmumford/weft v0.3.0/go.mod h1:0Ot2LGRSi3Jwy5NYmM9idnCcCys15sT67A8pSOA2Jhk=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
 github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
